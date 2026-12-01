@@ -961,11 +961,11 @@ const el={app:$('app'),hDate:$('hDate'),hSeason:$('hSeason'),hTotal:$('hTotal'),
   preview:$('preview'),obName:$('obName'),toast:$('toast'),modal:$('modal'),mbox:$('mbox'),start:$('startScreen'),settle:$('settle'),tip:$('tip'),
   ov:$('ov'),ovbox:$('ovbox'),hAcct:$('hAcct')};
 
-function setupCanvas(cv,w,h){const r=window.devicePixelRatio||1;cv.width=Math.round(w*r);cv.height=Math.round(h*r);cv.style.width=w+'px';cv.style.height=h+'px';
+function setupCanvas(cv,w,h){const r=Math.min(3,(window.devicePixelRatio||1)*2);cv.width=Math.round(w*r);cv.height=Math.round(h*r);cv.style.width=w+'px';cv.style.height=h+'px';
   const g=cv.getContext('2d');g.setTransform(r,0,0,r,0,0);cv._w=w;cv._h=h;return g;}
 setupCanvas(el.chart,762,330);
 
-function fit(){const s=Math.min(1,innerWidth/1280,innerHeight/720);el.app.style.transform=`scale(${s})`;}
+function fit(){const s=Math.min(innerWidth/1280,innerHeight/720);el.app.style.transform=`scale(${s})`;}
 addEventListener('resize',fit); fit();
 
 /* 종목 리스트 행 (한 번 만들고 값만 갱신 — 배당 연출이 끊기지 않게) */
