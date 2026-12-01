@@ -185,7 +185,7 @@ button:disabled{opacity:.45;cursor:default}
 .fin-body td.hint{box-shadow:inset 0 0 0 2px var(--warn)}
 .fin-body td.selc{outline:2px dashed var(--warn);outline-offset:-4px;background:rgba(245,158,11,.16)}
 .fin-body td.spark{text-align:center}
-.fin-foot{height:42px;flex:none;display:flex;align-items:center;gap:10px;padding:0 10px;border-top:1px solid var(--line)}
+.fin-foot{height:50px;flex:none;display:flex;align-items:center;gap:10px;padding:0 10px;border-top:1px solid var(--line)}
 #finMsg{font-size:12.5px;color:#CBD5E1;flex:1}
 #stampBtn{padding:6px 14px;font-weight:800;border-color:var(--stamp);background:#3b1220;color:#FECDD3}
 #stampFx{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);pointer-events:none;z-index:6}
@@ -269,6 +269,82 @@ button:disabled{opacity:.45;cursor:default}
 .pb-item .when{color:var(--sub);margin-right:6px}
 .pb-act{font-size:11px;font-weight:800;padding:0 6px;border-radius:4px;margin-right:5px}
 .pb-buy{background:#0e3a44;color:#67E8F9}.pb-sell{background:#36214d;color:#E9D5FF}.pb-avoid{background:#33240d;color:#FCD34D}.pb-hold{background:#334155}
+.st-guide{font-size:12.5px;color:#CBD5E1;line-height:1.45}
+.st-guide .mB,.st-guide .mP{display:inline-block;font-size:10.5px;font-weight:800;padding:0 5px;border-radius:4px;color:#0F172A}
+.st-guide .mB{background:#22D3EE}.st-guide .mP{background:#C084FC}
+.st-guide .mA{display:inline-block;font-size:10.5px;font-weight:800;padding:0 5px;border-radius:4px;background:#F59E0B;color:#0F172A}
+.pb-tabs .sc{font-size:11px;color:var(--sub);margin-left:5px}
+.pb-col h4{font-size:12px;color:var(--sub);font-weight:600;margin:2px 0 3px}
+.cmp{display:grid;grid-template-columns:20px 1fr;gap:6px;font-size:12px;line-height:1.4;padding:4px 0;border-bottom:1px solid #26344b}
+.cmp .ok{font-weight:900;text-align:center;border-radius:4px}
+.cmp .ok.y{color:#0F172A;background:#34D399}.cmp .ok.n{color:#0F172A;background:#FBBF24}.cmp .ok.z{color:var(--sub);background:#334155}
+.cmp .me{display:block;color:#F8FAFC;font-weight:700}
+.pnl-line{font-size:12.5px;margin-top:6px;padding:5px 8px;border-radius:6px;background:#162034}
+.les{font-size:12.5px;line-height:1.4;padding:4px 0 4px 8px;border-left:3px solid var(--warn);margin-bottom:4px;color:#F8FAFC}
+/* 시작 화면 조작법 */
+.ss-how{display:grid;grid-template-columns:auto auto;gap:6px 16px;font-size:13.5px;color:#CBD5E1;padding:10px 18px;border-radius:10px;background:rgba(15,23,42,.6);border:1px dashed var(--line)}
+.ss-how b{color:#F8FAFC;display:inline-block;min-width:70px}
+/* HUD 버튼 */
+.hbtn{padding:4px 10px;font-size:12.5px;font-weight:700;background:#24344d}
+.hbtn .k,.finbtn .k{font-size:10.5px;color:var(--sub);font-weight:500;margin-left:4px}
+.finbtn.open{background:#475569;border-color:#CBD5E1}
+/* 오버레이 창 (주문 확인 · 내 계좌) — 열려 있는 동안 시간 정지 */
+#ov{position:absolute;inset:0;z-index:42;background:rgba(2,6,23,.62);display:flex;align-items:center;justify-content:center}
+#ov[hidden]{display:none}
+.obox{background:#16213a;border:1px solid #64748B;border-radius:12px;padding:18px 22px;box-shadow:0 20px 60px rgba(0,0,0,.6);animation:tin .2s ease-out}
+.od{width:520px}
+.od .sidetag{font-size:13px;font-weight:800;padding:2px 10px;border-radius:6px;margin-left:6px;vertical-align:middle}
+.sidetag.buy{background:#3a1f26;color:#FCA5A5;border:1px solid #7f1d1d}
+.sidetag.sell{background:#1d2a45;color:#93C5FD;border:1px solid #1e3a8a}
+.od-price{font-size:13px;color:#CBD5E1;margin:-4px 0 12px}
+.od-qty{display:flex;align-items:center;gap:14px}
+.od-qty input{flex:1;height:26px;accent-color:#94A3B8;cursor:pointer}
+.od-qty.buy input{accent-color:#EF4444}.od-qty.sell input{accent-color:#3B82F6}
+.od-n{min-width:110px;text-align:right;font-size:13px}
+.od-n b{font-size:24px;font-weight:800}
+.od-pre{display:flex;gap:6px;align-items:center;margin:8px 0 12px;font-size:12px;color:var(--sub)}
+.od-pre button{padding:3px 12px;font-size:12.5px}
+.od-pre .kk{margin-left:auto}
+.od-grid{display:grid;grid-template-columns:150px 1fr;gap:7px 10px;align-items:center;font-size:13px;background:#1c2a44;border-radius:8px;padding:10px 14px}
+.od-grid .l{color:var(--sub)}
+.od-grid .v{text-align:right;font-weight:700}
+.od-grid .v small{font-weight:400;color:var(--sub);margin-left:6px}
+.wbar{position:relative;height:10px;border-radius:5px;background:#0F172A;margin-top:4px;overflow:hidden}
+.wbar i{position:absolute;left:0;top:0;bottom:0;background:#64748B;border-radius:5px}
+.wbar i.over{background:var(--warn)}
+.wbar .lim{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--warn);left:35%}
+.od-warn{min-height:20px;margin-top:10px;font-size:12.5px;color:#FDE68A;line-height:1.5}
+.od-warn div{padding:3px 8px;border-radius:5px;background:repeating-linear-gradient(135deg,rgba(245,158,11,.20) 0 8px,rgba(245,158,11,.06) 8px 16px);border:1px solid #92400E;margin-top:4px}
+.od .m-foot{margin-top:12px}
+.od .m-foot button{padding:8px 18px;font-weight:700}
+.m-go.buy{background:#7f1d1d;border-color:#EF4444;color:#fff}
+.m-go.sell{background:#1e3a8a;border-color:#3B82F6;color:#fff}
+.ac{width:900px}
+.ac-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:10px}
+.ac-stats div{background:#1c2a44;border-radius:7px;padding:6px 10px}
+.ac-stats .l{font-size:11px;color:var(--sub)}
+.ac-stats .v{font-size:16px;font-weight:800;margin-top:1px}
+.alloc{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:2px 0 4px;background:#0F172A}
+.alloc span{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#0F172A;white-space:nowrap;overflow:hidden;min-width:0}
+.alloc-leg{display:flex;gap:12px;font-size:11.5px;color:#CBD5E1;margin-bottom:10px}
+.alloc-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.ac table{width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:10px}
+.ac th{color:var(--sub);font-weight:600;font-size:11.5px;text-align:right;padding:4px 8px;border-bottom:1px solid var(--line)}
+.ac td{text-align:right;padding:5px 8px;border-bottom:1px solid #26344b}
+.ac th:first-child,.ac td:first-child{text-align:left}
+.ac tr.none td{color:var(--dim)}
+.ac h3{font-size:12.5px;color:var(--sub);font-weight:600;margin-bottom:4px;display:flex;gap:12px;align-items:center}
+.ac .st-leg{font-size:11px;display:flex;gap:10px;margin-left:auto}
+.ac .st-leg i{display:inline-block;width:14px;height:0;vertical-align:middle;margin-right:3px}
+.ac-cheer{font-size:13.5px;margin-bottom:8px}
+/* 재무표 도장 안내 */
+.fin-body td.hint::after{content:'!';position:absolute;top:0;right:2px;font-size:9px;font-weight:900;color:var(--warn)}
+#stampBtn.idle{opacity:.55}
+#stampBtn.ready{opacity:1;background:#9f1239;color:#fff;animation:pulse 1s ease-in-out infinite}
+#finMsg{line-height:1.35}
+#finMsg .stp{display:inline-block;font-weight:800;color:#0F172A;background:#FDE68A;border-radius:50%;width:16px;height:16px;line-height:16px;text-align:center;font-size:11px;margin-right:3px}
+#finMsg .hl{color:#FDE68A}
+.lesson-item .lbtn{margin-top:6px;padding:3px 10px;font-size:12px}
 .st-foot{height:30px;flex:none;display:flex;align-items:center;justify-content:center;font-size:12px;color:#CBD5E1;border-top:1px solid var(--line);background:#0b1222}
 </style>
 </head>
@@ -282,6 +358,7 @@ button:disabled{opacity:.45;cursor:default}
     <div class="h-item" id="hCashBox"><span class="lbl">현금</span><b id="hCash"></b><span id="hCashSub" class="sub"></span></div>
     <div class="h-item"><span class="lbl">다음 배당</span><b id="hDiv"></b></div>
     <div class="h-item"><span class="lbl">XP</span><b id="hXp"></b></div>
+    <button class="hbtn" id="hAcct">💼 내 계좌<span class="k">A</span></button>
     <div id="hSpeed"></div>
   </header>
 
@@ -331,6 +408,7 @@ button:disabled{opacity:.45;cursor:default}
 
   <div id="toast"></div>
   <div id="modal" hidden><div class="mbox" id="mbox"></div></div>
+  <div id="ov" hidden><div class="obox" id="ovbox"></div></div>
   <div id="startScreen"></div>
   <div id="settle" hidden></div>
   <div id="tip" hidden></div>
@@ -509,6 +587,7 @@ const S={
   ledger:[], trades:[], coachLog:[], stopLog:[], stampLog:[], stamped:COMP.map(()=>false),
   interestAcc:0, sel:0, chartMode:'D', finOpen:false, finSel:new Set(), finOpened:0,
   modalQ:[], modalOpen:false, tipShown:false, over:false, assetHist:[], fired:[],
+  ovOpen:false, ovResume:0,   // 주문 확인 · 내 계좌 창 (열려 있는 동안 시간 정지)
 };
 const px=(cid,d=S.day)=>SER[cid].c[d];
 const totalAssets=(d=S.day)=>S.cash+COMP.reduce((s,c)=>s+S.hold[c.slot].n*px(c.slot,d),0);
@@ -591,7 +670,8 @@ function renderModal(c){
     box.innerHTML=`<div class="m-kicker">${c.type==='final'?'게임 마지막 날 · 주가 반응 없음':'자동 정지 · 실적 시즌'}</div>
       <div class="m-title">📢 ${quarterName(q)} 실적 발표 ${c.type==='final'?'(마지막)':''}</div>
       <div class="erows">${rows}</div>
-      <div class="sub" style="margin-top:10px;font-size:12px">단위 억 원 · ▲▼는 직전 분기 대비 · 재무표에 새 열이 추가됐어요. ${c.type==='final'?'':'주가는 숫자 자체보다 <b>시장 기대보다 좋았는지</b>에 반응해요.'}</div>${foot}`;
+      <div class="sub" style="margin-top:10px;font-size:12px">단위 억 원 · ▲▼는 직전 분기 대비 · 재무표에 새 열이 추가됐어요. ${c.type==='final'?'':'주가는 숫자 자체보다 <b>시장 기대보다 좋았는지</b>에 반응해요.'}</div>
+      ${COMP.some(co=>co.qmap[q].netIncome>0&&co.qmap[q].operatingCashFlow<0)?`<div style="margin-top:6px;font-size:12.5px;color:#FDE68A">🟠 <b>주황 숫자</b> = 순이익은 흑자인데 본업 현금은 빠져나갔어요. 그 회사 재무제표(F)에서 그 칸을 찍어 주의 도장을 찍어 보세요.</div>`:''}${foot}`;
     box.querySelectorAll('.erow:not(.hd)').forEach((r,i)=>eTimers.push(setTimeout(()=>r.classList.add('show'),300*(i+1))));
   } else if(c.type==='breaking'){
     const {se}=c, co=COMP[se.cid], r=px(co.slot)/px(co.slot,S.day-1)-1;
@@ -606,32 +686,37 @@ function renderModal(c){
       <div class="sub" style="margin-top:10px;font-size:13px">놀라서 바로 팔기 전에, 회사의 숫자(재무표)가 실제로 나빠졌는지 먼저 확인해 보세요.</div>${foot}`;
   } else if(c.type==='lesson'){
     box.innerHTML=`<div class="m-kicker">자동 정지 · 교과서</div><div class="m-title">📘 지금 배울 것</div>
-      ${c.ls.map(x=>`<div class="lesson-item"><div class="co"><span class="slotchip" style="background:${SLOT_COLOR[x.c.slot]};width:16px;height:16px;line-height:16px;font-size:10px">${x.c.slot+1}</span> ${esc(x.c.name)}</div><div class="ls">${esc(x.l.lesson)}</div></div>`).join('')}
+      ${c.ls.map(x=>`<div class="lesson-item"><div class="co"><span class="slotchip" style="background:${SLOT_COLOR[x.c.slot]};width:16px;height:16px;line-height:16px;font-size:10px">${x.c.slot+1}</span> ${esc(x.c.name)}</div><div class="ls">${esc(x.l.lesson)}</div>${S.modalQ.length?'':`<button class="lbtn" data-fin="${x.c.slot}">📊 ${esc(x.c.name)} 재무제표 바로 보기</button>`}</div>`).join('')}
       <div class="sub" style="font-size:12px">기업 카드의 교과서 해설칸과 재무제표를 함께 보세요.</div>${foot}`;
+    box.querySelectorAll('[data-fin]').forEach(b=>b.onclick=()=>{const cid=+b.dataset.fin;nextCard();if(!S.modalOpen){selectStock(cid);openFin();}});
   }
   box.querySelector('#mGo').onclick=()=>nextCard();
 }
 
 /* ════════════════════════ 매매 ════════════════════════ */
-function planOrder(act,cid){
-  const c=COMP[cid], p=px(cid), h=S.hold[cid], tot=totalAssets();
-  let side,n=0,reason='';
-  if(act==='buy25'||act==='buy10'){side='buy';
-    n=Math.floor(tot*(act==='buy25'?0.25:0.10)/p);
-    while(n>0 && n*p+Math.round(n*p*C.FEE)>S.cash) n=Math.min(n-1,Math.floor(S.cash/(p*(1+C.FEE))));
+const ACT_SIDE={buy25:'buy',buy10:'buy',sell50:'sell',sellAll:'sell'};
+// 지금 현금으로 살 수 있는 최대 수량 (거래비용 포함)
+function maxBuy(cid){const p=px(cid);let n=Math.floor(S.cash/(p*(1+C.FEE)));while(n>0&&n*p+Math.round(n*p*C.FEE)>S.cash)n--;return Math.max(0,n);}
+// act = 버튼 종류(기본 수량), nOver = 확인 창 게이지로 고른 수량
+function planOrder(act,cid,nOver){
+  const c=COMP[cid], p=px(cid), h=S.hold[cid], tot=totalAssets(), side=ACT_SIDE[act];
+  let n=0,reason='';
+  if(side==='buy'){const mx=maxBuy(cid);
+    n=Math.min(nOver!=null?nOver:Math.floor(tot*(act==='buy25'?0.25:0.10)/p),mx);
     if(n<=0){n=0;reason='현금이 부족해요';}
-  } else {side='sell';
+  } else {
     if(!h.n) reason='가진 주식이 없어요';
-    else n=act==='sellAll'?h.n:Math.max(1,Math.floor(h.n/2));
+    else n=Math.min(h.n,nOver!=null?nOver:(act==='sellAll'?h.n:Math.max(1,Math.floor(h.n/2))));
+    if(n<0)n=0;
   }
   const amt=n*p, fee=Math.round(amt*C.FEE);
   const cashAfter=side==='buy'?S.cash-amt-fee:S.cash+amt-fee;
   const holdAfter=side==='buy'?h.n+n:h.n-n, totAfter=tot-fee;
   return {c,side,n,p,amt,fee,cashAfter,weight:holdAfter*p/totAfter,cashPct:cashAfter/totAfter,reason};
 }
-function doTrade(act,cid=S.sel){
+function doTrade(act,cid=S.sel,nOver){
   if(S.phase!=='play'||S.over||S.modalOpen) return null;
-  const P=planOrder(act,cid); if(!P.n){toast(P.reason,'tip');return null;}
+  const P=planOrder(act,cid,nOver); if(!P.n){toast(P.reason||'수량을 골라 주세요','tip');return null;}
   const h=S.hold[cid];
   if(P.side==='buy'){S.cash-=P.amt+P.fee;h.n+=P.n;h.cost+=P.amt+P.fee;}
   else {h.cost=h.n?h.cost*(h.n-P.n)/h.n:0;h.n-=P.n;S.cash+=P.amt-P.fee;}
@@ -643,6 +728,120 @@ function doTrade(act,cid=S.sel){
   return P;
 }
 const weightOf=cid=>S.hold[cid].n*px(cid)/totalAssets();
+
+/* ════════════════════════ 창 (주문 확인 · 내 계좌) ════════════════════════ */
+function openOv(){
+  if(!S.ovOpen){S.ovResume=S.speed;S.speed=0;S.ovOpen=true;}
+  el.ov.hidden=false; renderHUD(); renderSpeed();
+}
+function closeOv(){
+  if(!S.ovOpen) return; S.ovOpen=false; el.ov.hidden=true; ORD=null;
+  if(S.ovResume>0){S.speed=S.ovResume;} S.ovResume=0; renderHUD(); renderSpeed();
+}
+
+/* ── 주문 확인 창: 버튼 = 기본 수량, 게이지로 1주 단위 조절 ── */
+let ORD=null;
+function openOrder(act){
+  if(S.phase!=='play'||S.over||S.modalOpen||S.ovOpen) return;
+  const cid=S.sel, P=planOrder(act,cid);
+  if(!P.n){toast(P.reason,'tip');return;}
+  const p=px(cid), h=S.hold[cid], tot=totalAssets(), max=P.side==='buy'?maxBuy(cid):h.n;
+  const cl=n=>Math.max(1,Math.min(max,n));
+  const presets=P.side==='buy'
+    ?[['10%',cl(Math.floor(tot*0.10/p))],['25%',cl(Math.floor(tot*0.25/p))],['현금 전부',max]]
+    :[['25%',cl(Math.floor(h.n/4))],['50%',cl(Math.floor(h.n/2))],['전량',h.n]];
+  ORD={act,cid,side:P.side,n:P.n,max,presets};
+  openOv(); renderOrder();
+}
+function renderOrder(){
+  const o=ORD, c=COMP[o.cid], p=px(o.cid), h=S.hold[o.cid], buy=o.side==='buy', nm=buy?'매수':'매도';
+  el.ovbox.className='obox od';
+  el.ovbox.innerHTML=`<div class="m-kicker">주문 확인 · 창이 열려 있는 동안 시간은 멈춰 있어요</div>
+    <div class="m-title"><span class="slotchip" style="background:${SLOT_COLOR[c.slot]}">${c.slot+1}</span> ${esc(c.name)}<span class="sidetag ${o.side}">${nm}</span></div>
+    <div class="od-price">현재가 <b>${fmt(p)}원</b> · 지금 ${h.n?`<b>${fmt(h.n)}주</b> 보유 (평균 ${fmt(h.cost/h.n)}원)`:'보유 없음'}${S.stamped[c.slot]?' · <span class="caution">주의</span>':''}</div>
+    <div class="od-qty ${o.side}"><input type="range" id="odRange" min="1" max="${o.max}" step="1" value="${o.n}"><div class="od-n"><b id="odN"></b> 주</div></div>
+    <div class="od-pre">빠른 선택 ${o.presets.map((x,i)=>`<button data-i="${i}">${x[0]}</button>`).join('')}<span class="kk">← → 키 1주씩 · Shift는 10주씩</span></div>
+    <div class="od-grid">
+      <span class="l">${buy?'내는 돈':'받는 돈'}</span><span class="v" id="odAmt"></span>
+      <span class="l">거래비용 (0.11%)</span><span class="v" id="odFee"></span>
+      <span class="l">${buy?'남는 현금':'체결 후 현금'}</span><span class="v" id="odCash"></span>
+      <span class="l" id="odPnlL">${buy?'체결 후 이 회사 비중':'이번에 파는 몫의 손익'}</span><span class="v" id="odW"></span>
+    </div>
+    <div class="od-warn" id="odWarn"></div>
+    <div class="m-foot"><button id="odNo">취소 (Esc)</button><button class="m-go ${o.side}" id="odYes">${nm} 확정 (Enter)</button></div>`;
+  const rg=el.ovbox.querySelector('#odRange');
+  rg.oninput=()=>{o.n=+rg.value;updOrder();};
+  el.ovbox.querySelectorAll('.od-pre button').forEach(b=>b.onclick=()=>{o.n=o.presets[+b.dataset.i][1];rg.value=o.n;updOrder();});
+  el.ovbox.querySelector('#odNo').onclick=closeOv;
+  el.ovbox.querySelector('#odYes').onclick=confirmOrder;
+  updOrder();
+}
+function updOrder(){
+  const o=ORD; if(!o) return;
+  const P=planOrder(o.act,o.cid,o.n), c=COMP[o.cid], h=S.hold[o.cid], tot=totalAssets(), q=s=>el.ovbox.querySelector(s);
+  q('#odN').textContent=fmt(P.n);
+  q('#odAmt').innerHTML=`${fmt(P.amt)}원<small>총자산의 ${(P.amt/tot*100).toFixed(1)}%</small>`;
+  q('#odFee').textContent=fmt(P.fee)+'원';
+  q('#odCash').innerHTML=`${fmt(P.cashAfter)}원<small>${(P.cashPct*100).toFixed(0)}%</small>`;
+  const warns=[];
+  if(o.side==='buy'){
+    const w=P.weight*100;
+    q('#odW').innerHTML=`<b class="${P.weight>C.WEIGHT_WARN?'':''}" style="color:${P.weight>C.WEIGHT_WARN?'var(--warn)':'#F8FAFC'}">${w.toFixed(1)}%</b><div class="wbar"><i class="${P.weight>C.WEIGHT_WARN?'over':''}" style="width:${Math.min(100,w)}%"></i><span class="lim" title="35%"></span></div>`;
+    if(P.weight>C.WEIGHT_WARN) warns.push('⚠ 한 회사가 35%를 넘어요. 한 번의 사고에 크게 다칠 수 있어요.');
+    if(S.stamped[o.cid]) warns.push('⚠ 내가 주의 도장을 찍은 회사예요. 정말 사도 될까요?');
+    if(P.cashPct<0.05) warns.push('⚠ 현금이 거의 안 남아요. 싸졌을 때 더 살 돈이 없어요.');
+  } else {
+    const costPart=h.n?h.cost*P.n/h.n:0, gain=P.amt-P.fee-costPart, gr=costPart?gain/costPart:0;
+    q('#odW').innerHTML=`<span class="${sgn(gain)}">${gain>0?'+':''}${fmt(gain)}원 (${pct(gr)})</span>`;
+    if(P.n===h.n) warns.push('이 회사 주식을 모두 팔아요.');
+  }
+  q('#odWarn').innerHTML=warns.map(w=>`<div>${w}</div>`).join('');
+}
+function confirmOrder(){
+  const o=ORD; if(!o) return;
+  const P=doTrade(o.act,o.cid,o.n);
+  closeOv();
+  return P;
+}
+
+/* ── 내 계좌 창: 보유 종목 · 비중 · 계좌 성장 ── */
+function openAcct(){
+  if(S.phase!=='play'||S.over||S.modalOpen||S.ovOpen) return;
+  ORD=null; openOv(); renderAcct();
+}
+function renderAcct(){
+  const tot=totalAssets(), ret=tot/C.INIT_CASH-1, L=ledgerSums(), kr=KOSPI.c[S.day]/KOSPI.c[START_DAY]-1;
+  const stock=tot-S.cash;
+  const segs=[{nm:'현금',v:S.cash,col:'#64748B'},...COMP.map(c=>({nm:c.name,v:S.hold[c.slot].n*px(c.slot),col:SLOT_HEX[c.slot]}))].filter(s=>s.v>0);
+  const rows=COMP.map(c=>{const h=S.hold[c.slot],p=px(c.slot),val=h.n*p,pl=val-h.cost,pr=h.cost?pl/h.cost:0;
+    if(!h.n) return `<tr class="none"><td><span class="slotchip" style="background:${SLOT_COLOR[c.slot]};width:12px;height:12px"></span> ${esc(c.name)}</td><td>–</td><td>–</td><td>${fmt(p)}</td><td>–</td><td>–</td><td>0%</td></tr>`;
+    return `<tr><td><span class="slotchip" style="background:${SLOT_COLOR[c.slot]};width:12px;height:12px"></span> <b>${esc(c.name)}</b>${S.stamped[c.slot]?' <span class="caution">주의</span>':''}</td><td>${fmt(h.n)}주</td><td>${fmt(h.cost/h.n)}</td><td>${fmt(p)}</td><td><b>${fmt(val)}</b></td><td class="${sgn(pl)}">${pl>0?'+':''}${fmt(pl)} (${pct(pr)})</td><td>${(val/tot*100).toFixed(1)}%</td></tr>`;}).join('');
+  const days=S.day-START_DAY;
+  const cheer=days<5?'시간이 흐르면 아래 그래프에 내 계좌가 자라는 모습이 그려져요.'
+    :ret>kr?`👍 지금까지 가상 코스피(${pct(kr)})보다 앞서고 있어요.`
+    :ret>0?`조금씩 불어나고 있어요. 가상 코스피는 ${pct(kr)}예요.`:`지금은 손해 중이에요. 회사가 멀쩡한지 재무표로 확인해 보세요.`;
+  el.ovbox.className='obox ac';
+  el.ovbox.innerHTML=`<div class="m-kicker">${dateLabel(S.day)} · 창이 열려 있는 동안 시간은 멈춰 있어요</div>
+    <div class="m-title">💼 내 계좌 <span class="sub" style="font-size:14px;font-weight:600">시작 1,000만 원 → 지금 ${man(tot)} 원 <span class="${sgn(ret)}">(${pct(ret)})</span></span></div>
+    <div class="ac-cheer">${cheer}</div>
+    <div class="ac-stats">
+      <div><div class="l">총자산</div><div class="v">${man(tot)}</div></div>
+      <div><div class="l">현금</div><div class="v">${man(S.cash)}</div></div>
+      <div><div class="l">주식 평가액</div><div class="v">${man(stock)}</div></div>
+      <div><div class="l">받은 배당금</div><div class="v" style="color:var(--gold)">${fmt(L.div)}</div></div>
+      <div><div class="l">받은 현금 이자</div><div class="v" style="color:var(--interest)">${fmt(L.int)}</div></div>
+      <div><div class="l">낸 거래비용</div><div class="v sub">${fmt(L.fee)}</div></div>
+    </div>
+    <h3>내 돈이 어디에 있나</h3>
+    <div class="alloc">${segs.map(s=>`<span style="width:${s.v/tot*100}%;background:${s.col}">${s.v/tot>=0.07?`${(s.v/tot*100).toFixed(0)}%`:''}</span>`).join('')}</div>
+    <div class="alloc-leg">${segs.map(s=>`<span><i style="background:${s.col}"></i>${esc(s.nm)} ${(s.v/tot*100).toFixed(1)}%</span>`).join('')}</div>
+    <table><thead><tr><th>회사</th><th>보유</th><th>평균 단가</th><th>현재가</th><th>평가금액</th><th>손익</th><th>비중</th></tr></thead><tbody>${rows}</tbody></table>
+    <h3>계좌가 자라는 모습<span class="st-leg"><span><i style="border-top:2.5px solid #F8FAFC"></i>내 자산</span><span><i style="border-top:2px solid #A78BFA"></i>가상 코스피</span><span><i style="border-top:2px dashed #10B981"></i>예금 연 3%</span></span></h3>
+    <canvas id="acChart"></canvas>
+    <div class="m-foot"><span class="sub">A / Esc 로 닫기</span><button class="m-go" id="acClose">닫기</button></div>`;
+  el.ovbox.querySelector('#acClose').onclick=closeOv;
+  drawAssetChart(setupCanvas(el.ovbox.querySelector('#acChart'),854,170),854,170,true);
+}
 
 /* ════════════════════════ 코치 (교과서 모드) ════════════════════════ */
 const COACH={
@@ -693,19 +892,23 @@ function sparkSvg(vals){
   return `<svg width="${w}" height="${h}"><polyline points="${pts.join(' ')}" fill="none" stroke="#94A3B8" stroke-width="1.4"/><circle cx="${last[0]}" cy="${last[1]}" r="2.2" fill="#F8FAFC"/></svg>`;
 }
 function openFin(){
-  if(S.phase!=='play'||S.modalOpen||S.over) return;
+  if(S.phase!=='play'||S.modalOpen||S.over||S.ovOpen) return;
   if(!S.finOpen){S.finResume=S.speed;S.speed=0;S.finOpen=true;S.finOpened++;S.stopLog.push({d:S.day,type:'fin'});}
-  S.finSel.clear(); renderFin(); el.fin.hidden=false; renderHUD(); renderSpeed();
+  S.finSel.clear(); renderFin(); el.fin.hidden=false; renderHUD(); renderSpeed(); renderCard();
 }
 function closeFin(){
   if(!S.finOpen) return; el.fin.hidden=true; S.finOpen=false;
-  if(S.finResume>0){S.speed=S.finResume;S.finResume=0;} renderHUD(); renderSpeed();
+  if(S.finResume>0){S.speed=S.finResume;S.finResume=0;} renderHUD(); renderSpeed(); renderCard();
 }
+const FIN_GUIDE='<span class="stp">1</span>수상한 칸 클릭 (여러 칸 가능) → <span class="stp">2</span><b>[🔴 주의 도장 찍기]</b> 누르기<br><span class="hl">힌트: 순이익은 +인데 영업활동현금흐름은 −인 칸. 주황(!) 칸에 마우스를 올려 봐요.</span>';
+function finSelMsg(){return S.finSel.size?`칸 <b>${S.finSel.size}개</b>를 골랐어요 → 이제 오른쪽 <b>[🔴 주의 도장 찍기]</b>를 눌러요.<br><span class="sub">같은 칸을 다시 누르면 표시가 지워져요.</span>`:FIN_GUIDE;}
+function updStampBtn(){const b=el.fin.querySelector('#stampBtn');if(!b)return;const ready=S.finSel.size>0&&!S.stamped[S.sel];
+  b.classList.toggle('ready',ready);b.classList.toggle('idle',!S.finSel.size);}
 function renderFin(msg){
   const c=COMP[S.sel], qs=[]; for(let q=S.revealedQ-11;q<=S.revealedQ;q++)qs.push(q);
   let h=`<div class="fin-head"><span class="slotchip" style="background:${SLOT_COLOR[c.slot]}">${c.slot+1}</span><b>${esc(c.name)} · 기업실적분석</b><span class="sub" style="font-size:11.5px">분기 · 단위 억 원</span>
     <span class="fin-legend"><span><i class="lg-hint"></i>나빠지는 칸 힌트</span><span><i class="lg-sel"></i>내가 고른 의심 칸</span></span>
-    <button id="finClose">✕ 닫기 (Esc)</button></div><div class="fin-body"><table><colgroup><col style="width:122px">${qs.map(()=>'<col>').join('')}<col style="width:72px"></colgroup>
+    <button id="finClose">✕ 닫기 (F / Esc)</button></div><div class="fin-body"><table><colgroup><col style="width:122px">${qs.map(()=>'<col>').join('')}<col style="width:72px"></colgroup>
     <thead><tr><th class="rn" style="cursor:default">지표</th>${qs.map(q=>{const m=3*q;return `<th class="${q===S.revealedQ&&q>0?'new':''}">${monthShort(m)}</th>`;}).join('')}<th style="text-align:center">추이</th></tr></thead><tbody>`;
   for(const R of ROWS){
     const tip=R.key==='industryMetric'?`${R.tip} — ${c.industryMetricName}`:R.tip;
@@ -716,20 +919,22 @@ function renderFin(msg){
       h+=`<td class="cell${tips.length?' hint':''}${S.finSel.has(id)?' selc':''}${v<0?' neg':''}" data-id="${id}"${tips.length?` data-tip="${esc(tips.join(' · '))}"`:''}>${rowText(R.key,v)}</td>`;}
     h+=`<td class="spark">${sparkSvg(vals)}</td></tr>`;
   }
-  h+=`</tbody></table></div><div class="fin-foot"><span id="finMsg">${msg||(S.stamped[c.slot]?'<b style="color:#FDA4AF">[주의]</b> 이미 주의 도장을 찍은 회사예요.':'이상해 보이는 칸을 눌러 표시한 뒤 도장을 찍으세요. 용어에 마우스를 올리면 뜻이 나와요.')}</span><button id="stampBtn">🔴 주의 도장 찍기</button></div><div id="stampFx"></div>`;
+  h+=`</tbody></table></div><div class="fin-foot"><span id="finMsg">${msg||(S.stamped[c.slot]?'<b style="color:#FDA4AF">[주의]</b> 이미 주의 도장을 찍은 회사예요.':finSelMsg())}</span><button id="stampBtn">🔴 주의 도장 찍기</button></div><div id="stampFx"></div>`;
   el.fin.innerHTML=h;
   el.fin.querySelector('#finClose').onclick=closeFin;
   el.fin.querySelector('#stampBtn').onclick=doStamp;
   el.fin.querySelectorAll('td.cell').forEach(td=>td.onclick=()=>{const id=td.dataset.id;
-    if(S.finSel.has(id)){S.finSel.delete(id);td.classList.remove('selc');}else{S.finSel.add(id);td.classList.add('selc');}});
+    if(S.finSel.has(id)){S.finSel.delete(id);td.classList.remove('selc');}else{S.finSel.add(id);td.classList.add('selc');}
+    if(!S.stamped[S.sel]) setFinMsg(finSelMsg()); updStampBtn();});
+  updStampBtn();
 }
 function doStamp(){
   const c=COMP[S.sel];
-  if(!S.finSel.size){setFinMsg('먼저 이상해 보이는 칸을 눌러 표시하세요.');return;}
+  if(!S.finSel.size){setFinMsg('<span class="stp">1</span>먼저 표에서 <b>수상한 칸을 클릭</b>해 점선으로 표시한 뒤 이 버튼을 눌러요.<br><span class="hl">힌트: 순이익은 +인데 영업활동현금흐름은 −인 칸을 찾아봐요.</span>');return;}
   const sel=[...S.finSel].map(s=>{const [k,q]=s.split('|');return {k,q:+q};});
   const hit=c.hiddenContradictions.find(h=>sel.some(s=>s.k===h.metric&&h.quarters.includes(s.q)));
   S.finSel.clear();
-  if(!hit){renderFin('특별한 모순은 확인되지 않았습니다.');return;}
+  if(!hit){renderFin('특별한 모순은 확인되지 않았습니다. 감점은 없어요.<br><span class="hl">힌트: 순이익과 영업활동현금흐름이 반대로 가는 칸을 찾아봐요. 모순이 없는 회사도 있어요.</span>');return;}
   if(S.stamped[c.slot]){renderFin('이미 주의 도장을 찍은 회사예요.');return;}
   S.stamped[c.slot]=true; S.xp+=C.STAMP_XP;
   S.stampLog.push({d:S.day,cid:c.slot,early:monthOf(S.day)<hit.revealedByEventM});
@@ -753,7 +958,8 @@ const $=id=>document.getElementById(id);
 const el={app:$('app'),hDate:$('hDate'),hSeason:$('hSeason'),hTotal:$('hTotal'),hRet:$('hRet'),hCash:$('hCash'),hCashSub:$('hCashSub'),
   hCashBox:$('hCashBox'),hDiv:$('hDiv'),hXp:$('hXp'),hSpeed:$('hSpeed'),tk:$('tkTrack'),card:$('card'),chart:$('chart'),chTitle:$('chTitle'),
   chLegend:$('chLegend'),chModes:$('chModes'),startHint:$('startHint'),tipBubble:$('tipBubble'),fin:$('fin'),community:$('community'),list:$('list'),
-  preview:$('preview'),obName:$('obName'),toast:$('toast'),modal:$('modal'),mbox:$('mbox'),start:$('startScreen'),settle:$('settle'),tip:$('tip')};
+  preview:$('preview'),obName:$('obName'),toast:$('toast'),modal:$('modal'),mbox:$('mbox'),start:$('startScreen'),settle:$('settle'),tip:$('tip'),
+  ov:$('ov'),ovbox:$('ovbox'),hAcct:$('hAcct')};
 
 function setupCanvas(cv,w,h){const r=window.devicePixelRatio||1;cv.width=Math.round(w*r);cv.height=Math.round(h*r);cv.style.width=w+'px';cv.style.height=h+'px';
   const g=cv.getContext('2d');g.setTransform(r,0,0,r,0,0);cv._w=w;cv._h=h;return g;}
@@ -781,7 +987,7 @@ function renderHUD(){
   let nd=-1; for(let d=S.day+1;d<=END_DAY;d++) if(isDivDay(d)){nd=d;break;}
   el.hDiv.innerHTML=nd<0?'<span class="sub">끝</span>':`<span style="color:var(--gold)">D-${nd-S.day}</span>`;
   el.hXp.textContent=S.xp;
-  const sp=S.over?'종료':S.modalOpen||S.finOpen?'⏸ 자동 정지':S.speed===0?'⏸ 정지':`${'▶'.repeat(S.speed===4?3:S.speed)} ${S.speed}배`;
+  const sp=S.over?'종료':S.modalOpen||S.finOpen||S.ovOpen?'⏸ 자동 정지':S.speed===0?'⏸ 정지':`${'▶'.repeat(S.speed===4?3:S.speed)} ${S.speed}배`;
   el.hSpeed.textContent=sp; el.hSpeed.className=S.speed>0?'run':'';
 }
 function renderSpeed(){
@@ -814,13 +1020,13 @@ function renderCard(){
   const imArrow=v.im>v.imPrev?'<span class="up">↑</span>':v.im<v.imPrev?'<span class="down">↓</span>':'–';
   el.card.innerHTML=`<div class="c-top"><span class="slotchip" style="background:${SLOT_COLOR[c.slot]}">${c.slot+1}</span><span class="c-name">${esc(c.name)}</span>
       <span class="c-sector">${esc(c.sector)}</span><span class="typetag" data-tip="${esc(c.businessModel||'')}">${TYPE_TAG[c.archetype]||c.archetype}</span>
-      <button class="finbtn" id="finBtn">📊 재무제표</button></div>
+      <button class="finbtn${S.finOpen?' open':''}" id="finBtn">${S.finOpen?'✕ 재무제표 닫기':'📊 재무제표'}<span class="k">F</span></button></div>
     <div class="c-price"><span class="big ${sgn(r)}">${fmt(p)}원</span><span class="chg ${sgn(r)}">${r>0?'▲':r<0?'▼':''} ${pct(r,2)}</span>
       <span class="c-hold">${h.n?`보유 <b>${fmt(h.n)}주</b> · 평균 ${fmt(h.cost/h.n)}원 · <b class="${sgn(hr)}">${pct(hr)}</b> · 비중 ${(weightOf(c.slot)*100).toFixed(0)}%`:'<span class="sub">보유 없음</span>'}</span></div>
     <div class="c-metrics"><span>가격표 ${price}</span><span>배당수익률 <b>${(v.dy*100).toFixed(1)}%</b></span>
       <span>${esc(c.industryMetricName)} <b>${fmt(v.im)}</b> ${imArrow}</span></div>
     <div class="tb"><span class="tb-l">📘 교과서 해설</span><span class="tb-t">${esc(hint)}</span><span class="zone ${z[1]}">${z[0]}</span></div>`;
-  el.card.querySelector('#finBtn').onclick=openFin;
+  el.card.querySelector('#finBtn').onclick=()=>S.finOpen?closeFin():openFin();
 }
 
 /* ── 차트 ── */
@@ -944,12 +1150,12 @@ let hoverAct=null;
 function renderPreview(){
   const c=COMP[S.sel];
   el.obName.innerHTML=`대상: <b>[${c.slot+1}] ${esc(c.name)}</b>`;
-  if(!hoverAct||S.phase!=='play'){el.preview.className='';el.preview.innerHTML='<span class="sub">주문 버튼에 마우스를 올리면 체결 후 모습을 미리 보여 줘요. 매수는 총자산 대비, 매도는 보유 수량 대비 · 정지 중에도 현재가로 체결돼요.</span>';return;}
+  if(!hoverAct||S.phase!=='play'){el.preview.className='';el.preview.innerHTML='<span class="sub">주문 버튼을 누르면 확인 창이 떠요. 거기서 게이지로 수량을 고르고 [확정]을 눌러야 체결돼요. (창이 열린 동안 시간 정지)</span>';return;}
   const P=planOrder(hoverAct,S.sel);
   if(!P.n){el.preview.className='';el.preview.innerHTML=`<span class="sub">${P.reason}</span>`;return;}
   const warn=P.weight>C.WEIGHT_WARN;
   el.preview.className=warn?'warn':'';
-  el.preview.innerHTML=`${P.side==='buy'?'매수':'매도'} ${fmt(P.n)}주 × ${fmt(P.p)}원 → 체결 후 ${esc(c.name)} 비중 <b>${(P.weight*100).toFixed(1)}%</b> · 남는 현금 <b>${(P.cashPct*100).toFixed(1)}%</b> · 예상 거래비용 <b>${fmt(P.fee)}원</b>${warn?' &nbsp;⚠ 한 종목이 35%를 넘어요':''}`;
+  el.preview.innerHTML=`누르면 확인 창 · 기본 ${P.side==='buy'?'매수':'매도'} ${fmt(P.n)}주 × ${fmt(P.p)}원 → 체결 후 ${esc(c.name)} 비중 <b>${(P.weight*100).toFixed(1)}%</b> · 남는 현금 <b>${(P.cashPct*100).toFixed(1)}%</b> · 예상 거래비용 <b>${fmt(P.fee)}원</b>${warn?' &nbsp;⚠ 한 종목이 35%를 넘어요':''}`;
 }
 
 /* ── 토스트 ── */
@@ -966,23 +1172,38 @@ el.app.addEventListener('mousemove',e=>{if(el.tip.hidden)return;const r=el.app.g
 /* ════════════════════════ 조작 ════════════════════════ */
 function selectStock(i){S.sel=i;renderCard();renderChart();renderCommunity();renderList();renderPreview();if(S.finOpen){S.finSel.clear();renderFin();}}
 function setSpeed(sp){
-  if(S.phase!=='play'||S.over||S.modalOpen||S.finOpen) return;
+  if(S.phase!=='play'||S.over||S.modalOpen||S.finOpen||S.ovOpen) return;
   S.speed=sp; if(sp>0){S.lastSpeed=sp;el.startHint.hidden=true;}
   renderHUD();renderSpeed();
 }
 const togglePause=()=>setSpeed(S.speed>0?0:(S.lastSpeed||1));
 document.querySelectorAll('.speed button').forEach(b=>b.onclick=()=>setSpeed(+b.dataset.sp));
-document.querySelectorAll('.ob').forEach(b=>{b.onclick=()=>doTrade(b.dataset.act);
+document.querySelectorAll('.ob').forEach(b=>{b.onclick=()=>{hoverAct=null;renderPreview();openOrder(b.dataset.act);};
   b.onmouseenter=()=>{hoverAct=b.dataset.act;renderPreview();};b.onmouseleave=()=>{hoverAct=null;renderPreview();};});
+el.hAcct.onclick=()=>S.ovOpen&&!ORD?closeOv():openAcct();
+el.ov.addEventListener('mousedown',e=>{if(e.target===el.ov)closeOv();}); // 창 바깥을 누르면 닫기
 el.chModes.querySelectorAll('button').forEach(b=>b.onclick=()=>{S.chartMode=b.dataset.mode;renderChart();});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.blur();},true);
 document.addEventListener('keydown',e=>{
   if(S.phase==='start'){if(e.code==='Enter'||e.code==='Space'){e.preventDefault();startGame();}return;}
   if(S.phase!=='play')return;
+  if(S.ovOpen){ // 주문 확인 · 내 계좌 창
+    if(e.code==='Escape'||(e.code==='KeyA'&&!ORD)){e.preventDefault();closeOv();return;}
+    if(ORD){
+      if(e.code==='Enter'||e.code==='NumpadEnter'){e.preventDefault();confirmOrder();return;}
+      if((e.code==='ArrowLeft'||e.code==='ArrowRight')&&e.target.id!=='odRange'){e.preventDefault();
+        const st=(e.shiftKey?10:1)*(e.code==='ArrowLeft'?-1:1);ORD.n=Math.max(1,Math.min(ORD.max,ORD.n+st));
+        el.ovbox.querySelector('#odRange').value=ORD.n;updOrder();return;}
+    }
+    if(e.code==='Space')e.preventDefault();
+    return;
+  }
   if(e.code==='Space'){e.preventDefault();if(S.modalOpen){nextCard();return;}if(S.finOpen)return;togglePause();return;}
   if(e.code==='Escape'){if(S.modalOpen)nextCard();else if(S.finOpen)closeFin();return;}
   if(S.modalOpen)return;
   if(/^Digit[1-4]$/.test(e.code)){selectStock(+e.code.slice(5)-1);return;}
+  if(e.code==='KeyF'){S.finOpen?closeFin():openFin();return;}
+  if(e.code==='KeyA'){openAcct();return;}
   if(e.code==='KeyQ')setSpeed(1);else if(e.code==='KeyW')setSpeed(2);else if(e.code==='KeyE')setSpeed(4);
 });
 
@@ -990,7 +1211,7 @@ document.addEventListener('keydown',e=>{
 let lastT=performance.now(),acc=0;
 function frame(t){
   const dt=Math.min(t-lastT,1000);lastT=t;
-  if(S.phase==='play'&&S.speed>0&&!S.over&&!S.modalOpen&&!S.finOpen){
+  if(S.phase==='play'&&S.speed>0&&!S.over&&!S.modalOpen&&!S.finOpen&&!S.ovOpen){
     acc+=dt;const ms=C.MS_PER_DAY/S.speed;let n=0;
     while(acc>=ms&&S.speed>0&&!S.modalOpen&&!S.over&&n<4){acc-=ms;step();n++;}
     if(acc>ms*2)acc=0;
@@ -1002,6 +1223,9 @@ function frame(t){
 function renderStart(){
   el.start.innerHTML=`<div class="ss-title">투자마스터 <span>— 교과서 모드</span></div>
     <div class="ss-rules"><div><b>1</b>내 돈 1,000만 원으로 시작해요</div><div><b>2</b>2년(24개월) 동안 4개 회사에 투자해요</div><div><b>3</b>빚 없이, 내 돈으로만 사고팔아요</div></div>
+    <div class="ss-how"><span><b>Space</b>시간 흐르기 / 멈추기</span><span><b>1 ~ 4</b>회사 바꾸기</span>
+      <span><b>📊 F</b>재무제표 열고 닫기 · 수상한 칸에 도장</span><span><b>💼 A</b>내 계좌 보기</span>
+      <span><b>매수·매도</b>누르면 확인 창에서 수량을 골라요</span><span><b>끝나면</b>내 매매를 정답과 비교해요</span></div>
     <button class="ss-go" id="ssGo">시작</button><div class="ss-seed">시드 ${SEED} · Enter로도 시작</div>`;
   el.start.querySelector('#ssGo').onclick=startGame;
 }
@@ -1032,7 +1256,8 @@ function showSettlement(){
   S.phase='settle';S.speed=0;
   const tot=totalAssets(),ret=tot/C.INIT_CASH-1,L=ledgerSums(),kr=KOSPI.c[END_DAY]/KOSPI.c[START_DAY]-1;
   const dep=Math.pow(1+C.DEPOSIT_RATE,(END_DAY-START_DAY)/252)-1,{good,bad}=pickReview();
-  el.settle.innerHTML=`<div class="st-head"><h1>📒 결산 · 2년 교과서 코스 완료</h1><span class="sub">시드 ${SEED}</span></div>
+  const CMP=COMP.map(c=>compareFor(c)), all=CMP.flat().filter(x=>x.ok!==null), okN=all.filter(x=>x.ok).length;
+  el.settle.innerHTML=`<div class="st-head"><h1>📒 결산 · 2년 교과서 코스 완료</h1><span class="sub" style="font-size:12.5px">왼쪽: 내 돈이 어떻게 자랐나 · 오른쪽: 회사마다 <b style="color:#F8FAFC">내 매매를 정답과 비교</b>해요</span><span class="sub" style="margin-left:auto">시드 ${SEED}</span></div>
   <div class="st-body"><div class="st-col">
     <div class="st-stats">
       <div class="st-stat"><div class="l">최종 총자산</div><div class="v">${fmt(tot)}원</div></div>
@@ -1043,25 +1268,28 @@ function showSettlement(){
       <div class="st-stat"><div class="l">누적 거래비용</div><div class="v sub">${fmt(L.fee)}원</div></div>
     </div>
     <div class="st-box"><h3>같은 1,000만 원이었다면?<span class="st-leg"><span><i style="border-top:2.5px solid #F8FAFC"></i>내 자산 ${pct(ret)}</span><span><i style="border-top:2px solid #A78BFA"></i>가상 코스피 ${pct(kr)}</span><span><i style="border-top:2px dashed #10B981"></i>예금 연 3% ${pct(dep)}</span></span></h3><canvas id="stAsset"></canvas></div>
-    <div class="st-box"><h3>코치 한마디</h3><div class="rv"><span class="ic g">잘한 점</span><span>${esc(good)}</span></div><div class="rv"><span class="ic b">고칠 점</span><span>${esc(bad)}</span></div></div>
+    <div class="st-box"><h3>코치 한마디<span style="margin-left:auto;color:#F8FAFC">정답 따라 하기 <b style="color:#34D399">${okN}</b> / ${all.length}</span></h3><div class="rv"><span class="ic g">잘한 점</span><span>${esc(good)}</span></div><div class="rv"><span class="ic b">고칠 점</span><span>${esc(bad)}</span></div></div>
     <div class="st-btns"><button id="stSame">↺ 같은 시드로 다시</button><button id="stNew">🎲 새 시드로 다시</button></div>
   </div><div class="st-col">
-    <div class="st-box" style="flex:1;display:flex;flex-direction:column;gap:6px;min-height:0"><h3>기업별 정답 해설 · 그때 무슨 일이 있었나<span class="st-leg"><span>큰 꼬리표 = 정답 매매 · 작은 B/S = 내 매매</span></span></h3>
-      <div class="pb-tabs" id="pbTabs">${COMP.map(c=>`<button data-c="${c.slot}">[${c.slot+1}] ${esc(c.name)}</button>`).join('')}</div>
+    <div class="st-box" style="flex:1;display:flex;flex-direction:column;gap:6px;min-height:0"><h3 style="color:#F8FAFC;font-size:14px;margin-bottom:0">회사별 복습 · 내 매매 vs 정답 매매</h3>
+      <div class="st-guide">차트에서 <span class="mB">B</span> <span class="mP">S</span> 작은 꼬리표는 <b>내가</b> 사고판 달, 큰 꼬리표(<span class="mB">정답 매수</span> <span class="mP">정답 매도</span> <span class="mA">✋ 피하기</span>)는 <b>정답</b>이에요. 아래 ✓ 표시로 비교해 보세요.</div>
+      <div class="pb-tabs" id="pbTabs">${COMP.map((c,i)=>{const v=CMP[i].filter(x=>x.ok!==null);return `<button data-c="${c.slot}">[${c.slot+1}] ${esc(c.name)}<span class="sc">✓${v.filter(x=>x.ok).length}/${v.length}</span></button>`;}).join('')}</div>
       <canvas id="stPb"></canvas><div class="pb-cols" id="pbCols"></div></div>
   </div></div>
   <div class="st-foot">※ 이 게임은 재미를 위해 수익률을 후하게 만들었습니다. 실제 주식시장의 장기 평균은 연 7~10% 수준이며, 배당소득세 15.4%와 물가 상승도 고려해야 합니다.</div>`;
   el.settle.hidden=false;
   drawAssetChart(setupCanvas(el.settle.querySelector('#stAsset'),536,190));
-  setupCanvas(el.settle.querySelector('#stPb'),664,260);
+  setupCanvas(el.settle.querySelector('#stPb'),664,200);
   el.settle.querySelectorAll('#pbTabs button').forEach(b=>b.onclick=()=>showPlaybook(+b.dataset.c));
   showPlaybook(0);
   el.settle.querySelector('#stSame').onclick=()=>restart(SEED);
   el.settle.querySelector('#stNew').onclick=()=>restart(Math.floor(Math.random()*1e9));
 }
 function restart(seed){const u=new URL(location.href);u.searchParams.set('seed',String(seed>>>0));u.searchParams.set('go','1');location.href=u.toString();}
-function drawAssetChart(g){
-  const W=536,H=190,padL=6,padR=60,padT=10,padB=18,h=S.assetHist.filter(x=>x.d>=START_DAY);
+function drawAssetChart(g,W=536,H=190,live){
+  const padL=6,padR=60,padT=10,padB=18,h=S.assetHist.filter(x=>x.d>=START_DAY&&x.d<=S.day);
+  if(live){if(h.length&&h[h.length-1].d===S.day)h[h.length-1]={d:S.day,total:totalAssets()};else h.push({d:S.day,total:totalAssets()});}
+  if(h.length<2){g.fillStyle='#64748B';g.font='13px Malgun Gothic,sans-serif';g.textAlign='center';g.fillText('시간이 흐르면 여기에 그래프가 그려져요',W/2,H/2);g.textAlign='left';return;}
   const mine=h.map(x=>x.total),ko=h.map(x=>C.INIT_CASH*KOSPI.c[x.d]/KOSPI.c[START_DAY]),de=h.map(x=>C.INIT_CASH*Math.pow(1+C.DEPOSIT_RATE,(x.d-START_DAY)/252));
   const all=[...mine,...ko,...de];let hi=Math.max(...all),lo=Math.min(...all);const sp=hi-lo||1;hi+=sp*0.08;lo-=sp*0.08;
   const X=i=>padL+(W-padL-padR)*i/(h.length-1),Y=v=>padT+(hi-v)/(hi-lo)*(H-padT-padB);
@@ -1070,6 +1298,9 @@ function drawAssetChart(g){
   g.fillStyle='#64748B';g.textAlign='center';for(let m=1;m<=24;m+=3){const i=h.findIndex(x=>monthOf(x.d)===m);if(i>=0)g.fillText(monthShort(m),X(i),H-4);}g.textAlign='left';
   const line=(vals,color,w,dash)=>{g.strokeStyle=color;g.lineWidth=w;g.setLineDash(dash||[]);g.beginPath();vals.forEach((v,i)=>i?g.lineTo(X(i),Y(v)):g.moveTo(X(i),Y(v)));g.stroke();g.setLineDash([]);};
   line(de,'#10B981',1.6,[5,4]);line(ko,'#A78BFA',1.6);line(mine,'#F8FAFC',2.4);g.lineWidth=1;
+  // 시작선 (1,000만 원)
+  g.strokeStyle='rgba(148,163,184,.35)';g.setLineDash([2,3]);g.beginPath();g.moveTo(padL,Y(C.INIT_CASH));g.lineTo(W-padR,Y(C.INIT_CASH));g.stroke();g.setLineDash([]);
+  g.fillStyle='#64748B';g.fillText('시작',padL+2,Y(C.INIT_CASH)-4);
 }
 function showPlaybook(cid){
   const c=COMP[cid],cv=el.settle.querySelector('#stPb');
@@ -1080,16 +1311,43 @@ function showPlaybook(cid){
   drawCandles(cv,bars,{volume:false,lines:[{vals:barMA(bars,10),color:'#FBBF24',dash:[5,4],width:1.4}],preCount:12,
     xlabels:xLabelsFor(bars,'M'),markers:[...tradeMarkers(bars,cid,true),...pbm]});
   const actName={buy:'매수',sell:'매도',avoid:'피하기',hold:'보유'};
-  const pb=c.idealPlaybook.map(p=>`<div class="pb-item"><span class="when">${monthShort(p.m)}</span><span class="pb-act pb-${p.action}">${actName[p.action]||p.action}${p.pctOfAssets?' '+p.pctOfAssets+'%':''}</span>${esc(p.reason)}</div>`).join('');
+  const cmp=compareFor(c);
+  const pb=cmp.map(x=>{const p=x.p;return `<div class="cmp"><span class="ok ${x.ok===null?'z':x.ok?'y':'n'}">${x.ok===null?'–':x.ok?'✓':'✗'}</span><span><span class="when sub">${monthShort(p.m)} 정답</span> <span class="pb-act pb-${p.action}">${actName[p.action]||p.action}${p.pctOfAssets?' '+p.pctOfAssets+'%':''}</span>${esc(p.reason)}<span class="me">나: ${esc(x.me)}</span></span></div>`;}).join('');
+  const pl=companyPnl(cid), traded=S.trades.some(t=>t.cid===cid);
+  const pnl=`<div class="pnl-line">이 회사에서 내 손익 (배당 포함): ${traded?`<b class="${sgn(pl)}">${pl>0?'+':''}${fmt(pl)}원</b>`:'<span class="sub">거래 없음</span>'}</div>`;
+  const les=c.lessonMoments.map(l=>`<div class="les">${esc(l.lesson)}</div>`).join('');
   const evs=MK.events.filter(e=>e.cid===cid).map(e=>`<div class="pb-item"><span class="when">${monthShort(e.ev.m)}</span>${esc(e.ev.headline)} <span class="${sgn(e.ev.priceImpactPct)}">(${e.ev.priceImpactPct>0?'+':''}${e.ev.priceImpactPct}%)</span></div>`).join('');
-  const hc=c.hiddenContradictions.map(h=>`<div class="pb-item"><span class="pb-act pb-avoid">숨은 모순</span>${esc(h.explanation)}</div>`).join('');
-  el.settle.querySelector('#pbCols').innerHTML=`<div><h3 style="font-size:12px;color:var(--sub);margin-bottom:3px">정답 매매</h3>${pb}</div><div><h3 style="font-size:12px;color:var(--sub);margin-bottom:3px">그때 무슨 일이 있었나</h3>${hc}${evs}</div>`;
+  const hc=c.hiddenContradictions.map(h=>`<div class="pb-item"><span class="pb-act pb-avoid">숨은 모순</span>${esc(h.explanation)}${S.stamped[cid]?' <b style="color:#34D399">→ 내가 도장으로 찾았어요 ✓</b>':' <b style="color:#FBBF24">→ 나는 못 찾았어요</b>'}</div>`).join('');
+  el.settle.querySelector('#pbCols').innerHTML=`<div class="pb-col"><h4>정답과 내 매매 비교</h4>${pb}${pnl}</div><div class="pb-col"><h4>📘 이 회사에서 배울 점</h4>${les}<h4 style="margin-top:6px">그때 무슨 일이 있었나</h4>${hc}${evs}</div>`;
 }
+// 정답 매매 하나하나를 내 매매와 비교 (ok: true 따라 함 · false 못 따라 함 · null 해당 없음)
+function sharesAt(cid,d){let n=0;for(const t of S.trades)if(t.cid===cid&&t.d<=d)n+=t.side==='buy'?t.n:-t.n;return n;}
+function compareFor(c){
+  const tr=S.trades.filter(t=>t.cid===c.slot), pb=c.idealPlaybook;
+  const inM=(t,a,b)=>{const m=monthOf(t.d);return m>=a&&m<=b;};
+  const used=new Set(); // 내 매매 1건은 정답 1개에만 맞춰 셈
+  const take=(side,a,b)=>{const t=tr.find(t=>t.side===side&&!used.has(t)&&inM(t,a,b));if(t)used.add(t);return t;};
+  return pb.map((p,i)=>{
+    const nextM=pb[i+1]?pb[i+1].m:M_LAST+1;
+    if(p.action==='buy'){const hit=take('buy',p.m-1,p.m+2);
+      return {p,ok:!!hit,me:hit?`${monthShort(monthOf(hit.d))}에 샀어요`:'이 무렵에 사지 않았어요'};}
+    if(p.action==='sell'){const hit=take('sell',p.m-2,p.m+1);
+      if(hit) return {p,ok:true,me:`${monthShort(monthOf(hit.d))}에 팔았어요`};
+      return sharesAt(c.slot,dayIdx(p.m,DPM-1))>0?{p,ok:false,me:'팔지 않고 계속 들고 있었어요'}:{p,ok:null,me:'이때 가진 주식이 없었어요'};}
+    if(p.action==='avoid'){const a=i===0?1:p.m, b=nextM-1, hit=tr.find(t=>t.side==='buy'&&inM(t,a,b));
+      return {p,ok:!hit,me:hit?`${monthShort(monthOf(hit.d))}에 샀어요 (피해야 했어요)`:'사지 않고 잘 피했어요'};}
+    return {p,ok:null,me:''};
+  });
+}
+function companyPnl(cid){let v=0;for(const e of S.ledger){if(e.cid!==cid)continue;
+  if(e.t==='buy')v-=e.amt+e.fee;else if(e.t==='sell')v+=e.amt-e.fee;else if(e.t==='div')v+=e.amt;}
+  return v+S.hold[cid].n*px(cid,END_DAY);}
 
 /* ════════════════════════ 검증용 훅 (개발자 도구에서 TM.*) ════════════════════════ */
 window.TM={S,C,COMP,SER,KOSPI,MK,SEED,START_DAY,END_DAY,monthOf,dayIdx,
   trade:(act,cid)=>doTrade(act,cid), nextCard, setSpeed, openFin, closeFin, selectStock, totalAssets, startGame,
   selectCells:(ids)=>{ids.forEach(i=>S.finSel.add(i));renderFin();}, stamp:()=>doStamp(),
+  openOrder, confirmOrder, openAcct, closeOv, ord:()=>ORD, compareFor, companyPnl,
   checkAnchors(){const fails=[];let worst=0;
     COMP.forEach(c=>{for(let m=M_FIRST;m<=M_LAST;m++){const cl=SER[c.slot].c[dayIdx(m,DPM-1)],a=c.mmap[m].close,dv=cl/a-1;worst=Math.max(worst,Math.abs(dv));if(Math.abs(dv)>C.ANCHOR_CHECK)fails.push({co:c.name,m,cl,a,dv});}});
     let kw=0;for(let m=M_FIRST;m<=M_LAST;m++)kw=Math.max(kw,Math.abs(KOSPI.c[dayIdx(m,DPM-1)]/MAC[m].kospiClose-1));
