@@ -1226,7 +1226,7 @@ function renderStart(){
     <div class="ss-how"><span><b>Space</b>시간 흐르기 / 멈추기</span><span><b>1 ~ 4</b>회사 바꾸기</span>
       <span><b>📊 F</b>재무제표 열고 닫기 · 수상한 칸에 도장</span><span><b>💼 A</b>내 계좌 보기</span>
       <span><b>매수·매도</b>누르면 확인 창에서 수량을 골라요</span><span><b>끝나면</b>내 매매를 정답과 비교해요</span></div>
-    <button class="ss-go" id="ssGo">시작</button><div class="ss-seed">시드 ${SEED} · Enter로도 시작</div>`;
+    <button class="ss-go" id="ssGo">시작</button><div class="ss-seed" style="font-size:14px;color:#CBD5E1">교과서를 끝냈다면 → <a href="real/" style="color:#93C5FD">실전 모드</a> (4년 · 7종목 · 해설 없음)</div><div class="ss-seed">시드 ${SEED} · Enter로도 시작</div>`;
   el.start.querySelector('#ssGo').onclick=startGame;
 }
 function startGame(){
