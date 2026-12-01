@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 const src = process.argv[2] || path.join(__dirname, '..', '..', '..', '16_데이터팩', 'textbook_mini_datapack.json');
-const out = path.join(__dirname, '..', 'data.js');
+const out = path.join(__dirname, '..', 'classic', 'data.js'); // 예전 Build 0 화면용 (새 화면은 game/build1)
 
 const d = JSON.parse(fs.readFileSync(src, 'utf8'));
 const problems = [];
