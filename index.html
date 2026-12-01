@@ -319,7 +319,11 @@ button:disabled{opacity:.45;cursor:default}
 .od .m-foot button{padding:8px 18px;font-weight:700}
 .m-go.buy{background:#7f1d1d;border-color:#EF4444;color:#fff}
 .m-go.sell{background:#1e3a8a;border-color:#3B82F6;color:#fff}
-.ac{width:900px}
+.ac{width:1120px;padding:24px 28px 20px}
+.ac .m-title{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.ac .ac-cheer{margin:0 0 0 auto;font-size:13px;font-weight:600;color:#CBD5E1}
+.ac-grid{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:20px;align-items:start}
+.ac .m-foot{margin-top:16px}
 .ac-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:10px}
 .ac-stats div{background:#1c2a44;border-radius:7px;padding:6px 10px}
 .ac-stats .l{font-size:11px;color:var(--sub)}
@@ -336,7 +340,8 @@ button:disabled{opacity:.45;cursor:default}
 .ac h3{font-size:12.5px;color:var(--sub);font-weight:600;margin-bottom:4px;display:flex;gap:12px;align-items:center}
 .ac .st-leg{font-size:11px;display:flex;gap:10px;margin-left:auto}
 .ac .st-leg i{display:inline-block;width:14px;height:0;vertical-align:middle;margin-right:3px}
-.ac-cheer{font-size:13.5px;margin-bottom:8px}
+.ac-cheer{font-size:13.5px}
+.ac .ac-stats{margin-bottom:14px}.ac .ac-stats > div{padding:8px 12px}.ac h3{margin:2px 0 6px}.ac .alloc-leg{margin-bottom:14px}.ac td{padding:6px 8px}
 /* 재무표 도장 안내 */
 .fin-body td.hint::after{content:'!';position:absolute;top:0;right:2px;font-size:9px;font-weight:900;color:var(--warn)}
 #stampBtn.idle{opacity:.55}
@@ -817,13 +822,12 @@ function renderAcct(){
     if(!h.n) return `<tr class="none"><td><span class="slotchip" style="background:${SLOT_COLOR[c.slot]};width:12px;height:12px"></span> ${esc(c.name)}</td><td>–</td><td>–</td><td>${fmt(p)}</td><td>–</td><td>–</td><td>0%</td></tr>`;
     return `<tr><td><span class="slotchip" style="background:${SLOT_COLOR[c.slot]};width:12px;height:12px"></span> <b>${esc(c.name)}</b>${S.stamped[c.slot]?' <span class="caution">주의</span>':''}</td><td>${fmt(h.n)}주</td><td>${fmt(h.cost/h.n)}</td><td>${fmt(p)}</td><td><b>${fmt(val)}</b></td><td class="${sgn(pl)}">${pl>0?'+':''}${fmt(pl)} (${pct(pr)})</td><td>${(val/tot*100).toFixed(1)}%</td></tr>`;}).join('');
   const days=S.day-START_DAY;
-  const cheer=days<5?'시간이 흐르면 아래 그래프에 내 계좌가 자라는 모습이 그려져요.'
+  const cheer=days<5?'시간이 흐르면 오른쪽 그래프에 내 계좌가 자라는 모습이 그려져요.'
     :ret>kr?`👍 지금까지 가상 코스피(${pct(kr)})보다 앞서고 있어요.`
     :ret>0?`조금씩 불어나고 있어요. 가상 코스피는 ${pct(kr)}예요.`:`지금은 손해 중이에요. 회사가 멀쩡한지 재무표로 확인해 보세요.`;
   el.ovbox.className='obox ac';
   el.ovbox.innerHTML=`<div class="m-kicker">${dateLabel(S.day)} · 창이 열려 있는 동안 시간은 멈춰 있어요</div>
-    <div class="m-title">💼 내 계좌 <span class="sub" style="font-size:14px;font-weight:600">시작 1,000만 원 → 지금 ${man(tot)} 원 <span class="${sgn(ret)}">(${pct(ret)})</span></span></div>
-    <div class="ac-cheer">${cheer}</div>
+    <div class="m-title">💼 내 계좌 <span class="sub" style="font-size:14px;font-weight:600">시작 1,000만 원 → 지금 ${man(tot)} 원 <span class="${sgn(ret)}">(${pct(ret)})</span></span><span class="ac-cheer">${cheer}</span></div>
     <div class="ac-stats">
       <div><div class="l">총자산</div><div class="v">${man(tot)}</div></div>
       <div><div class="l">현금</div><div class="v">${man(S.cash)}</div></div>
@@ -835,12 +839,13 @@ function renderAcct(){
     <h3>내 돈이 어디에 있나</h3>
     <div class="alloc">${segs.map(s=>`<span style="width:${s.v/tot*100}%;background:${s.col}">${s.v/tot>=0.07?`${(s.v/tot*100).toFixed(0)}%`:''}</span>`).join('')}</div>
     <div class="alloc-leg">${segs.map(s=>`<span><i style="background:${s.col}"></i>${esc(s.nm)} ${(s.v/tot*100).toFixed(1)}%</span>`).join('')}</div>
-    <table><thead><tr><th>회사</th><th>보유</th><th>평균 단가</th><th>현재가</th><th>평가금액</th><th>손익</th><th>비중</th></tr></thead><tbody>${rows}</tbody></table>
-    <h3>계좌가 자라는 모습<span class="st-leg"><span><i style="border-top:2.5px solid #F8FAFC"></i>내 자산</span><span><i style="border-top:2px solid #A78BFA"></i>가상 코스피</span><span><i style="border-top:2px dashed #10B981"></i>예금 연 3%</span></span></h3>
-    <canvas id="acChart"></canvas>
+    <div class="ac-grid"><div><h3>회사별 보유</h3>
+    <table><thead><tr><th>회사</th><th>보유</th><th>평균 단가</th><th>현재가</th><th>평가금액</th><th>손익</th><th>비중</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div><h3>계좌가 자라는 모습<span class="st-leg"><span><i style="border-top:2.5px solid #F8FAFC"></i>내 자산</span><span><i style="border-top:2px solid #A78BFA"></i>가상 코스피</span><span><i style="border-top:2px dashed #10B981"></i>예금 연 3%</span></span></h3>
+    <canvas id="acChart"></canvas></div></div>
     <div class="m-foot"><span class="sub">A / Esc 로 닫기</span><button class="m-go" id="acClose">닫기</button></div>`;
   el.ovbox.querySelector('#acClose').onclick=closeOv;
-  drawAssetChart(setupCanvas(el.ovbox.querySelector('#acChart'),854,170),854,170,true);
+  drawAssetChart(setupCanvas(el.ovbox.querySelector('#acChart'),440,190),440,190,true);
 }
 
 /* ════════════════════════ 코치 (교과서 모드) ════════════════════════ */
